@@ -1,0 +1,26 @@
+{
+  "academy": "SQL & PostgreSQL Academy",
+  "slug": "sql-postgres-academy",
+  "mode": "prelaunch",
+  "currencies": {
+    "hu": "HUF",
+    "en": "USD",
+    "zh": "CNY"
+  },
+  "products": {
+    "pro_builder": {
+      "monthly_price_id": "price_sql-postgres-academy_pro_mo",
+      "annual_price_id": "price_sql-postgres-academy_pro_yr"
+    },
+    "team_academy": {
+      "monthly_price_id": "price_sql-postgres-academy_team_mo",
+      "annual_price_id": "price_sql-postgres-academy_team_yr",
+      "min_seats": 5
+    }
+  },
+  "promo_codes": [
+    "SQLLAUNCH25",
+    "BUDAPEST2026",
+    "NGDALLACCESS"
+  ]
+}
